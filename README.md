@@ -17,6 +17,7 @@ This Privacy Policy explains how we collect, use, store, and protect your inform
 Depending on how you use the app, we may collect the following information:
 - **Account & Authentication Information:** Phone number and one-time verification code (OTP) used to sign in securely.
 - **Facility, Staff & Service Data:** Information you enter or update regarding your healthcare facility, doctors, specialties, available services, lab tests, pricing, and booking requests.
+- **Location Information:** Hospital location (coordinates or address) provided by the facility to display its location to patients and manage service areas.
 - **Financial & Bank Account Information:** Bank account holder name, bank name, account number, and IBAN submitted by the facility for payout/account record management, as well as wallet balance and transaction history displayed from our servers. *(The app does not process direct in-app money transfers or withdrawals from this screen.)*
 - **Photos & Camera Access:** When you grant camera permission, the app uses the camera solely to capture and upload photos of the hospital, facilities, or services.
 - **Push Notifications:** Device notification tokens to send important updates regarding booking requests and account activity.
@@ -25,6 +26,7 @@ Depending on how you use the app, we may collect the following information:
 We use the collected information to:
 - Authenticate your account and provide access to your facility dashboard.
 - Manage and process booking requests, doctors, services, and pricing.
+- Display your hospital's location and manage service coverage accurately.
 - Display wallet balances, transaction logs, and save updated payout bank account details.
 - Upload facility and service images provided by you.
 - Send operational notifications and improve app reliability and security.
@@ -61,6 +63,7 @@ If you have any questions about this Privacy Policy or your data, please contact
 حسب استخدامك للتطبيق، قد نقوم بجمع المعلومات التالية:
 - **بيانات الحساب وتسجيل الدخول:** رقم الهاتف ورمز التحقق (OTP) لتسجيل الدخول بشكل آمن.
 - **بيانات المنشأة والأطباء والخدمات:** البيانات التي تدخلها أو تحدثها بخصوص المنشأة الصحية، الأطباء، التخصصات، الخدمات، التحاليل، الأسعار، وطلبات الحجز.
+- **بيانات الموقع الجغرافي:** موقع المستشفى (الإحداثيات أو العنوان) الذي تحدده المنشأة لعرض موقعها وإدارة نطاق الخدمة.
 - **البيانات المالية والحساب البنكي:** اسم صاحب الحساب، واسم البنك، ورقم الحساب، ورقم الـ IBAN التي تدخلها المنشأة لتحديث بياناتها البنكية، بالإضافة إلى عرض رصيد المحفظة وسجل المعاملات من خوادمنا. *(لا يقوم التطبيق بتنفيذ تحويلات مالية أو عمليات سحب مباشرة من هذه الشاشة).*
 - **الكاميرا والصور:** عند منح صلاحية الكاميرا، تُستخدم فقط لالتقاط ورفع صور المستشفى والخدمات.
 - **الإشعارات (Push Notifications):** مُعرّف الجهاز الخاص بالإشعارات لإرسال تنبيهات طلبات الحجز وتحديثات الحساب.
@@ -69,6 +72,7 @@ If you have any questions about this Privacy Policy or your data, please contact
 نستخدم المعلومات التي نجمعها من أجل:
 - التحقق من هويتك وإتاحة الدخول إلى لوحة تحكم المنشأة.
 - إدارة طلبات الحجز والأطباء والخدمات والأسعار.
+- عرض موقع المستشفى وتحديد نطاق الخدمة بدقة.
 - عرض رصيد المحفظة وسجل المعاملات وحفظ تحديثات بيانات الحساب البنكي.
 - رفع صور المنشأة والخدمات التي تختار إضافتها.
 - إرسال الإشعارات التشغيلية وتحسين أمان وجودة التطبيق.
